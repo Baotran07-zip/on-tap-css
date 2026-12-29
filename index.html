@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-name">Sóng xanh</h1>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="#lich">Lịch học</a></li>
+        <li><a href="#khoa-hoc">Khóa học</a></li>
+        <li><a href="#dang-ki">Đăng ký</a></li>
+      </ul>
+    </nav>  
+  </header>
+
+  <main>
+    <h1>Học bơi cùng Sóng Xanh</h1>
+    <img src="anh/ho-boi.png" alt="Hồ bơi của câu lạc bộ">
+
+    <section id="lich">
+      <h2>Lịch học</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Buổi</th>
+            <th>Giờ</th>
+            <th>Hồ</th>
+            <th>Huấn luyện viên</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Thứ Hai</th>
+            <td>17 giờ</td>
+            <td rowspan="2">Hồ A</td>
+            <td>An</td>
+          </tr>
+
+          <tr>
+            <th>Thứ Tư</th>
+            <td>18 giờ</td>
+            <td>Bình</td>
+          </tr>
+
+          <tr>
+            <th>Thứ Bảy</th>
+            <td>7 giờ</td>
+            <td>Hồ B</td>
+            <td>An</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4">Nghỉ khi trời mưa to</td></tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="khoa-hoc">
+      <div class="cards">
+
+        <article class="card" id="first-card">
+          <span class="badge">Mới</span>
+          <h3>Cơ bản</h3>
+          <p>600.000đ</p>
+        </article>
+
+        <article class="card">
+          <h3>Nâng cao</h3>
+          <p>800.000đ</p>
+        </article>
+
+        <article class="card">
+          <h3>Trẻ em</h3>
+          <p>500.000đ</p>
+        </article>
+      </div>
+    </section>
+    <section id="dang-ky">
+      <h2>Đăng ký</h2>
+      <form action="/dang-ky" method="post">
+
+        <p>
+          <label for="ho-ten">Họ tên</label>
+          <input type="text" id="ho-ten" name="ho-ten" min-lenght="2" required>
+        </p>
+
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="@example.com" required>
+        </p>
+
+        <p>
+          <label for="sdt">Số điện thoại</label>
+          <input type="tel" id="sdt" name="sdt" patter="0[0-9]{9}" placeholder="0912345678" required>
+        </p>
+
+        <p>
+          <label for="ngay">Ngày bắt đầu</label>
+          <input type="date" id="ngay" name="ngay" required>
+        </p>
+
+        <p>
+          <label for="so_nguoi">Số người</label>
+          <input type="number" id="so_nguoi" name="so_nguoi" value="1" max="4" min="1" required>
+        </p>
+
+        <p>
+          Khóa:
+          <input type="radio" id="co_ban" name="khoa" value="co_ban">
+          <label for="co_ban">Cơ bản</label>
+
+          <input type="radio" id="nang_cao" name="khoa" value="nang_cao">
+          <label for="nang_cao">Nâng cao</label>
+
+          <input type="radio" id="tre_em" name="khoa" value="tre_em">
+          <label for="tre_em">Trẻ em</label>
+        </p>
+
+        <p>
+          Cần mượn:
+          <input type="checkbox"  name="muon" value="kinh">
+          <label for="kinh">Kính bơi</label>
+
+          <input type="checkbox" name="muon" value="phao">
+          <label for="phao">Phao</label>
+        </p>
+
+        <p>
+          <label for="co-so">Cơ sở</label>
+          <select id="co-so" name="co-so">
+            <option value="quan_1">Quận 1</option>
+            <option value="quan_7">Quận 7</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="ghi-chu">Ghi chú</label>
+          <textarea id="ghi-chu" name="ghi-chu" maxlenght="150"></textarea>
+        </p>
+        <button type="submit" class="btn">Đăng ký</button>
+        <button type="reset" class="btn btn-phu">Nhập lại</button>
+
+      </form>
+
+    </section>
+
+    <aside>
+      <p>Học viên nhớ mang mũ bơi.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>Câu lạc bộ bơi Sóng Xanh</p>
+
+  </footer>
+  
+</body>
+</html>
